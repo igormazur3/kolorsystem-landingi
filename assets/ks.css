@@ -1,0 +1,42 @@
+/* Kolor System – wspólne style landingów (key visual z brand brain) */
+@font-face{font-family:"MD Nichrome";src:url(nichrome-black.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:"MD Nichrome";src:url(nichrome-ultra.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--lime:#8CFF50;--cyan:#00BEFF;--yellow:#FFEB50;--ink:#040A17;--bg:#F7F7F7;--line:#E1E1E1;--muted:#4a505c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Poppins,sans-serif;font-weight:500}
+a{color:var(--ink)}a:hover{color:#0090C4}
+img{max-width:100%}
+.d{font-family:"MD Nichrome",Impact,sans-serif;text-transform:uppercase;font-weight:900;line-height:.9;letter-spacing:.01em}
+.wrap{max-width:1200px;margin:0 auto;padding-left:28px;padding-right:28px}
+.pc{background:var(--cyan) url(wzor-cyan.svg) center/1280px auto repeat}
+.pl{background:var(--lime) url(wzor-lime.svg) center/1280px auto repeat}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+button{font-family:inherit;cursor:pointer;color:var(--ink)}
+.btn{display:inline-block;transition:transform .12s,box-shadow .12s}.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 6px 0 var(--ink)!important}
+input:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.opt{border:3px solid var(--ink);border-radius:3px;background:#fff}
+.opt[aria-pressed="true"]{background:var(--lime);box-shadow:4px 3px 0 var(--ink)}
+.tag-price{position:relative;display:inline-flex;align-items:baseline;gap:6px;background:var(--yellow);border:4px solid var(--ink);border-radius:999px;padding:6px 20px 6px 40px}
+.tag-price::before{content:"";position:absolute;left:13px;top:50%;margin-top:-7px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--ink);box-sizing:border-box}
+details{border-bottom:3px solid var(--ink)}
+summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:17px;font-weight:700;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:0 0 32px;height:32px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:22px}
+summary .pm::before{content:"+"}details[open] summary .pm{background:var(--lime)}details[open] summary .pm::before{content:"−"}
+details p{margin:0;padding:0 48px 18px 0;font-size:15px;line-height:1.65}
+
+/* ===== Warstwa opisów dla właściciela ===== */
+.note{display:flex;gap:14px;align-items:flex-start;background:#fff;border:3px dashed var(--ink);border-radius:6px;padding:14px 16px;margin:0 0 18px;font-size:14px;line-height:1.55;color:var(--ink);text-align:left;text-shadow:none;text-transform:none;font-family:Poppins,sans-serif;font-weight:500}
+.note .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center;font-family:"MD Nichrome",Impact,sans-serif;font-weight:900;font-size:20px}
+.note b.t{display:block;font-size:15px;margin-bottom:2px}
+.note p{margin:4px 0 0!important;font-size:14px!important;line-height:1.55!important}
+.note .k{font-weight:700}
+.note code{background:var(--bg);padding:1px 5px;border-radius:3px;font-size:12.5px}
+body.no-notes .note,body.no-notes .intro{display:none}
+.intro{background:var(--ink);color:#fff}
+.intro h2{color:var(--lime)}
+.intro .box{border:2px solid var(--lime);border-radius:6px;padding:14px 16px}
+.intro .box.y{border-color:var(--yellow)}
+.toggle{position:fixed;right:20px;bottom:20px;z-index:50;border:4px solid var(--ink);border-radius:3px;background:var(--lime);padding:12px 18px;font-weight:700;font-size:15px;box-shadow:5px 4px 0 var(--ink)}
+@media (max-width:760px){.wrap{padding-left:18px;padding-right:18px}.hide-m{display:none!important}.big{font-size:56px!important}.toggle{padding:8px 12px;font-size:13px}}
